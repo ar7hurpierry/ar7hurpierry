@@ -16,4 +16,4 @@ O código desses três é privado porque pretendo comercializá-los. Para proces
 
 **Com o que eu trabalho:** TypeScript, JavaScript, React, Python, Java, SQL, Electron, Node.js, Git.
 
-**Contato:** arthurpierry78@gmail.com
+**Contato:** arthurpierry78@gmail.com · [LinkedIn](https://linkedin.com/in/arthur-pierry-344678221)
