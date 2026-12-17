@@ -10,7 +10,7 @@ Gosto de fazer software que alguém usa de verdade no dia seguinte. Quase tudo o
 
 [**Palma**](https://github.com/ar7hurpierry/palma): controla o PC pelo celular na rede de casa, com mouse, teclado, mídia, a tela ao vivo e arquivos. Servidor em Python, app web instalável no iPhone, app Android em Java e site de download em Cloudflare Workers.
 
-[**Betchrys**](https://github.com/ar7hurpierry/betchrys): app desktop de gestão financeira e controle de banca, com foco em não perder dados e em desempenho em telas 4K. Electron e JavaScript puro.
+[**Betchrys**](https://github.com/ar7hurpierry/betchrys): app desktop de gestão financeira e controle de banca. Electron e JavaScript puro.
 
 O código desses três é privado porque pretendo comercializá-los. Para processos seletivos, libero o acesso.
 
